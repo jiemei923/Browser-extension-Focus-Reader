@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "专注阅读"
+  },
+  "extensionDescription": {
+    "message": "通过在文本中加入“专注点”，引导视线，减少分心，让阅读更轻松。"
+  },
+  "eyebrow": {
+    "message": "ADHD 阅读辅助"
+  },
+  "appTitle": {
+    "message": "专注阅读"
+  },
+  "statusOff": {
+    "message": "未开启"
+  },
+  "statusOn": {
+    "message": "已开启"
+  },
+  "statusRefresh": {
+    "message": "需刷新"
+  },
+  "statusUnavailable": {
+    "message": "当前页不可用"
+  },
+  "currentPageTitle": {
+    "message": "当前网页"
+  },
+  "currentPageHint": {
+    "message": "为正文添加视觉锚点，并尽量保持中文词语整体加粗。"
+  },
+  "toggleTitle": {
+    "message": "开启或关闭阅读增强"
+  },
+  "strengthLabel": {
+    "message": "增强强度"
+  },
+  "strengthLight": {
+    "message": "轻"
+  },
+  "strengthMedium": {
+    "message": "中"
+  },
+  "strengthStrong": {
+    "message": "强"
+  },
+  "languageLabel": {
+    "message": "界面语言 (Interface language)"
+  },
+  "languageAuto": {
+    "message": "跟随浏览器"
+  },
+  "browserLanguageEnglish": {
+    "message": "英文"
+  },
+  "browserLanguageChinese": {
+    "message": "中文"
+  },
+  "languageChinese": {
+    "message": "中文"
+  },
+  "languageEnglish": {
+    "message": "英文"
+  },
+  "shortcutTitle": {
+    "message": "快捷键"
+  },
+  "shortcutHint": {
+    "message": "在网页上按这个键或组合键，一键开启或关闭专注阅读。"
+  },
+  "shortcutListening": {
+    "message": "请按键"
+  },
+  "previewTitle": {
+    "message": "预览"
+  },
+  "sampleText": {
+    "message": "中文词语会尽量保持整体加粗，阅读长文时更容易找到视觉锚点。"
+  },
+  "missingTabError": {
+    "message": "找不到当前标签页"
+  }
+}

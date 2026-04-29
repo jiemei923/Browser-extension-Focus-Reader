@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title></title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="app">
+      <header class="header">
+        <div>
+          <p class="eyebrow" data-i18n="eyebrow"></p>
+          <h1 data-i18n="appTitle"></h1>
+        </div>
+        <span id="statusBadge" class="badge"></span>
+      </header>
+
+      <section class="panel">
+        <div class="switch-row">
+          <div>
+            <h2 data-i18n="currentPageTitle"></h2>
+            <p class="hint" data-i18n="currentPageHint"></p>
+          </div>
+          <label class="switch" for="enabled" data-i18n-title="toggleTitle">
+            <input id="enabled" type="checkbox">
+            <span class="slider"></span>
+          </label>
+        </div>
+      </section>
+
+      <section class="panel">
+        <label for="strength" data-i18n="strengthLabel"></label>
+        <select id="strength">
+          <option value="light" data-i18n="strengthLight"></option>
+          <option value="medium" data-i18n="strengthMedium"></option>
+          <option value="strong" data-i18n="strengthStrong"></option>
+        </select>
+      </section>
+
+      <section class="panel">
+        <label class="label-with-icon" for="language">
+          <svg class="language-icon" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="language-icon-page language-icon-page-left" d="M3.5 3.5H12L15 20.5H5.5C4.4 20.5 3.5 19.6 3.5 18.5V3.5Z"></path>
+            <path class="language-icon-page language-icon-page-right" d="M12 8H18.5C19.6 8 20.5 8.9 20.5 10V20.5H15L12 8Z"></path>
+            <path class="language-icon-line" d="M7 14L9 8.5L11 14"></path>
+            <path class="language-icon-line" d="M7.8 12.3H10.2"></path>
+            <path class="language-icon-line" d="M14.2 12.5H19"></path>
+            <path class="language-icon-line" d="M16.6 10.8V12.5"></path>
+            <path class="language-icon-line" d="M15.1 12.5C15.8 15.2 17 17 18.8 18.2"></path>
+            <path class="language-icon-line" d="M18.4 12.5C17.9 15 16.7 16.8 14.8 18.1"></path>
+          </svg>
+          <span data-i18n="languageLabel"></span>
+        </label>
+        <select id="language">
+          <option value="auto" data-i18n="languageAuto"></option>
+          <option value="zh_CN" data-i18n="languageChinese"></option>
+          <option value="en" data-i18n="languageEnglish"></option>
+        </select>
+      </section>
+
+      <section class="panel">
+        <div class="shortcut-row">
+          <div>
+            <h2 data-i18n="shortcutTitle"></h2>
+            <p class="hint" data-i18n="shortcutHint"></p>
+          </div>
+          <button id="shortcutButton" class="shortcut-button" type="button"></button>
+        </div>
+      </section>
+
+      <section class="panel">
+        <h2 data-i18n="previewTitle"></h2>
+        <p class="preview" id="preview"></p>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

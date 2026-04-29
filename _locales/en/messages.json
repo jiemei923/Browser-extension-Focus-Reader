@@ -1,0 +1,83 @@
+{
+  "extensionName": {
+    "message": "Focus Reader"
+  },
+  "extensionDescription": {
+    "message": "A reading helper that adds visual anchors to web text."
+  },
+  "eyebrow": {
+    "message": "ADHD reading helper"
+  },
+  "appTitle": {
+    "message": "Focus Reader"
+  },
+  "statusOff": {
+    "message": "Off"
+  },
+  "statusOn": {
+    "message": "On"
+  },
+  "statusRefresh": {
+    "message": "Refresh"
+  },
+  "statusUnavailable": {
+    "message": "Unavailable"
+  },
+  "currentPageTitle": {
+    "message": "Current page"
+  },
+  "currentPageHint": {
+    "message": "Adds visual anchors to body text so long pages are easier to scan."
+  },
+  "toggleTitle": {
+    "message": "Turn reading enhancement on or off"
+  },
+  "strengthLabel": {
+    "message": "Enhancement strength"
+  },
+  "strengthLight": {
+    "message": "Light"
+  },
+  "strengthMedium": {
+    "message": "Medium"
+  },
+  "strengthStrong": {
+    "message": "Strong"
+  },
+  "languageLabel": {
+    "message": "Interface language"
+  },
+  "languageAuto": {
+    "message": "Follow browser"
+  },
+  "browserLanguageEnglish": {
+    "message": "English"
+  },
+  "browserLanguageChinese": {
+    "message": "Chinese"
+  },
+  "languageChinese": {
+    "message": "Chinese"
+  },
+  "languageEnglish": {
+    "message": "English"
+  },
+  "shortcutTitle": {
+    "message": "Shortcut"
+  },
+  "shortcutHint": {
+    "message": "Press this key or key combo on a page to turn Focus Reader on or off."
+  },
+  "shortcutListening": {
+    "message": "Press a key"
+  },
+  "previewTitle": {
+    "message": "Preview"
+  },
+  "sampleText": {
+    "message": "Reading long articles can feel easier when each line has clear visual anchors."
+  },
+  "missingTabError": {
+    "message": "Cannot find the current tab"
+  }
+}
